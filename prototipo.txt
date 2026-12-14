@@ -1,0 +1,32 @@
+==================================================
+EXTRATO DA CAMPANHA — TEMA 10 (MARKETING DIGITAL PARA DS • AULA ÚNICA 3h30)
+Data: 14/12/2026, 14:09:24
+==================================================
+
+1) IDENTIDADE
+   Marca: DulDev
+   Título (SEO): Curso técnico de programação em Juiz de Fora | Programe
+   Descrição (meta): Aprenda a programar na prática com o curso técnico de Desenvolvimento de Sistemas da Programe. Formação em 18 meses, turmas noturnas, projetos reais.
+   URL sugerida: https://exemplo.com/curso-tecnico-de-programacao-em-juiz-de-fora-programe
+
+2) LANDING PAGE
+   H1: Curso técnico de programação em Juiz de Fora
+   Subtítulo: Aprenda programando de verdade, com projetos e mentoria.
+   CTA: Quero saber mais sobre a próxima turma
+   Oferta: Formação em 18 meses, com projetos reais e mentoria de professores que atuam no mercado.
+   Preço: 18x R$ 350 sem juros
+   Prova social: Mais de 1.200 alunos formados
+
+3) COLETA DE INTERESSADOS
+   Leads no localStorage: 1
+   Registros de CRM: 0
+
+4) INDICADORES
+   Impressões: 10.000   Cliques: 300   Investimento: R$ 600,00
+   Taxa de conversão (real x meta): 0,33% x 1,50%
+   CPL (real x meta): R$ 600,00 x R$ 130,00
+   Volume de leads (real x meta): 1 x 4
+
+5) EM UMA FRASE
+   Conversão: Fora da meta | Custo: Fora da meta | Volume: Fora da meta
+==================================================

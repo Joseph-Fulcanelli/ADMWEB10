@@ -1,0 +1,259 @@
+=====================================================================
+TEMA 10 - CAMPANHA DIGITAL (DS) - O QUE COLOCAR EM CADA CAMPO
+Arquivo de apoio para o protótipo:
+https://almeida-cma.github.io/adm_web10/prototipo-campanha.html
+=====================================================================
+
+COMO USAR (siga nesta ordem, a ordem importa):
+1) Aba 1 (Landing page): copie os valores da PARTE 1 e clique em
+   "Salvar landing page".
+2) Aba 2 (Formulário): cadastre os 5 leads (PARTE 2). O número de
+   leads cadastrados é o que alimenta TODAS as contas da aba 3.
+3) Aba 3 (Indicadores): copie os números e metas da PARTE 3 e clique
+   em "Salvar números e metas".
+4) Ainda na aba 3: clique em "Gerar extrato" e "Copiar". É esse texto
+   que você entrega (PARTE 4 tem ele já pronto para conferência).
+
+ATENÇÃO: clique em "Popular leads de exemplo" UMA vez só. Se clicar
+duas vezes, ficam 10 leads e todas as contas mudam. Se errar, use
+"Apagar todos os leads" e comece de novo.
+
+=====================================================================
+PARTE 1 - ABA 1: LANDING PAGE (copie exatamente como está)
+=====================================================================
+
+CAMPO: Título (<title>)
+VALOR: Curso técnico de programação em Juiz de Fora | Programe
+(55 caracteres - o site exige 50 a 60, então fica verde)
+
+CAMPO: Marca
+VALOR: Escola Programe
+
+CAMPO: Meta descrição (140-160 caracteres)
+VALOR: Aprenda a programar na prática no curso técnico de Desenvolvimento de Sistemas da Programe. 18 meses, turmas noturnas e projetos reais com mentoria.
+(148 caracteres - fica verde)
+
+CAMPO: H1 (título principal da página)
+VALOR: Curso técnico de programação em Juiz de Fora
+(44 caracteres - dentro do limite de 10 a 70)
+
+CAMPO: Subtítulo curto
+VALOR: Aprenda programando de verdade, com projetos e mentoria.
+
+CAMPO: Texto do CTA (a ação que queremos do visitante)
+VALOR: Quero garantir minha vaga na próxima turma
+(verbo no imperativo + benefício: é o que o visitante deve fazer)
+
+CAMPO: O que a página oferece (parágrafo)
+VALOR: Formação de 18 meses em Desenvolvimento de Sistemas, com aulas práticas, projetos reais e mentoria de professores que atuam no mercado. Turmas noturnas, material incluso e certificado reconhecido.
+
+CAMPO: Preço / Investimento
+VALOR: 18x R$ 350 sem juros (R$ 6.300 no total)
+
+CAMPO: Prova social
+VALOR: Mais de 1.200 alunos formados e nota 4,8/5 em 320 avaliações
+
+DEPOIS: clique em "Salvar landing page".
+Confira no painel "Como o Google vai exibir": os 3 selos devem ficar
+verdes (Título, Descrição e H1).
+
+POR QUE ESSES VALORES (se o professor perguntar):
+- O título tem a palavra-chave ("curso técnico de programação") + a
+  cidade + a marca, e cabe nos 60 caracteres que o Google mostra.
+- A meta descrição tem 148 caracteres: não é cortada e resume oferta,
+  duração e diferencial (projetos e mentoria).
+- O H1 repete a promessa principal em linguagem de gente, diferente
+  do título (que é feito para o buscador).
+- O CTA fala em primeira pessoa ("quero") e diz o próximo passo, em
+  vez de "clique aqui" ou "enviar".
+- Preço e prova social aparecem na própria página: quem chega já
+  sabe quanto custa e vê que outras pessoas confiaram.
+
+=====================================================================
+PARTE 2 - ABA 2: FORMULÁRIO (5 leads)
+=====================================================================
+
+CAMINHO MAIS RÁPIDO: clique em "Popular leads de exemplo" (cria os 5
+leads abaixo de uma vez).
+
+Se preferir digitar um por um (Nome / E-mail / Cidade):
+1) Lucas Andrade    / lucas@exemplo.com       / Juiz de Fora, MG
+2) Mariana Souza    / mariana@exemplo.com     / Barbacena, MG
+3) Pedro Lima       / pedro@exemplo.com       / Juiz de Fora, MG
+4) Camila Reis      / camila@exemplo.com      / Santos Dumont, MG
+5) José Carlos      / josecarlos@exemplo.com  / Juiz de Fora, MG
+
+Depois clique em "Simular automação em todos os pendentes".
+Resultado esperado no contador: "5 lead(s) no localStorage - 5 no CRM
+- 0 pendente(s)" e 10 registros de CRM (2 por lead: e-mail de
+boas-vindas + registro no CRM).
+
+O QUE ISSO PROVA: automação = gatilho (lead cadastrado) + ação
+(enviar e-mail e criar o registro no CRM), sem ninguém digitando.
+
+=====================================================================
+PARTE 3 - ABA 3: NÚMEROS E METAS
+=====================================================================
+
+Use o CENÁRIO A (recomendado). Ele fecha com todos os indicadores
+dentro da meta e é o mais fácil de explicar.
+
+---------------------------------------------------------------------
+CENÁRIO A - CAMPANHA QUE BATEU AS METAS (recomendado)
+---------------------------------------------------------------------
+1. Números da campanha (real - fictícios)
+   Impressões:      12000
+   Cliques:         400
+   Investimento:    600
+
+2. Metas combinadas antes da campanha
+   Meta de leads:          5
+   Meta de conversão (%):  1.0
+   Meta de CPL (R$):       130
+
+RESULTADO QUE O SITE VAI MOSTRAR (confira se aparecer igual):
+   CTR (cliques / impressões):        3,33%
+   CPC (investimento / cliques):      R$ 1,50
+   Conversão (5 / 400 x 100):         1,25%   -> meta 1,00%  = META ATINGIDA
+   CPL (600 / 5):                     R$ 120  -> meta R$ 130 = META ATINGIDA
+   Volume de leads (contagem):        5       -> meta 5      = META ATINGIDA
+
+FRASES PARA LER EM VOZ ALTA (o site gera estas):
+- Conversão: "De cada 100 cliques, 1,25 viraram lead. Nossa meta era
+  1,00 - por isso o status é: meta atingida."
+- CPL: "Cada lead custou R$ 120,00. Nossa meta era pagar no máximo
+  R$ 130,00 - por isso o status é: meta atingida."
+- Volume: "Conseguimos 5 leads. Nossa meta era 5 - por isso o status
+  é: meta atingida."
+
+DIAGNÓSTICO DO SITE: "Tudo dentro da meta. O próximo passo é testar um
+criativo novo e verificar se a conversão sobe ainda mais - sem mexer no
+investimento total."
+
+---------------------------------------------------------------------
+CENÁRIO B - ALTERNATIVA PARA DISCUSSÃO (conversão boa, custo caro)
+---------------------------------------------------------------------
+Use só se o professor pedir um caso com problema, ou para comparar.
+Continua com os mesmos 5 leads.
+
+   Impressões: 9000   Cliques: 300   Investimento: 900
+   Meta de leads: 5   Meta de conversão (%): 1.5   Meta de CPL: 90
+
+RESULTADO:
+   Conversão: 1,67% x meta 1,50%  = META ATINGIDA
+   CPL:       R$ 180 x meta R$ 90 = FORA DA META
+   Leads:     5 x meta 5          = META ATINGIDA
+   CTR 3,33% - CPC R$ 3,00
+
+DIAGNÓSTICO DO SITE: "Próximo passo: custo. A conversão pode estar boa,
+mas o dinheiro está saindo caro por lead. Duas alavancas: subir a
+conversão (para dividir o mesmo investimento por mais leads) ou trocar
+o criativo."
+
+A LIÇÃO: conversão boa não garante campanha barata. O CPL junta as duas
+pontas (dinheiro investido e leads gerados).
+
+---------------------------------------------------------------------
+SE QUISER CRIAR NÚMEROS PRÓPRIOS, use estas 3 contas:
+---------------------------------------------------------------------
+   CTR       = cliques / impressões x 100
+   Conversão = leads / cliques x 100        (leads = nº na aba 2)
+   CPL       = investimento / leads
+
+Regra de veredito do site:
+- Conversão e leads (quanto maior, melhor): >= meta = atingida;
+  >= 75% da meta = perto; abaixo disso = fora.
+- CPL (quanto menor, melhor): <= meta = atingida; <= 125% da meta =
+  perto; acima disso = fora.
+
+=====================================================================
+PARTE 4 - EXTRATO PRONTO (Cenário A, com os 5 leads e a automação)
+=====================================================================
+O site gera este texto no botão "Gerar extrato" (a data sai automática).
+Se o seu formulário pedir o extrato colado, use este:
+
+==================================================
+EXTRATO DA CAMPANHA - TEMA 10 (MARKETING DIGITAL PARA DS - AULA ÚNICA 3h30)
+Data: (gerada pelo site)
+==================================================
+
+1) IDENTIDADE
+   Marca: Escola Programe
+   Título (SEO): Curso técnico de programação em Juiz de Fora | Programe
+   Descrição (meta): Aprenda a programar na prática no curso técnico de Desenvolvimento de Sistemas da Programe. 18 meses, turmas noturnas e projetos reais com mentoria.
+   URL sugerida: https://exemplo.com/curso-tecnico-de-programacao-em-juiz-de-fora-programe
+
+2) LANDING PAGE
+   H1: Curso técnico de programação em Juiz de Fora
+   Subtítulo: Aprenda programando de verdade, com projetos e mentoria.
+   CTA: Quero garantir minha vaga na próxima turma
+   Oferta: Formação de 18 meses em Desenvolvimento de Sistemas, com aulas práticas, projetos reais e mentoria de professores que atuam no mercado. Turmas noturnas, material incluso e certificado reconhecido.
+   Preço: 18x R$ 350 sem juros (R$ 6.300 no total)
+   Prova social: Mais de 1.200 alunos formados e nota 4,8/5 em 320 avaliações
+
+3) COLETA DE INTERESSADOS
+   Leads no localStorage: 5
+   Registros de CRM: 10
+
+4) INDICADORES
+   Impressões: 12.000   Cliques: 400   Investimento: R$ 600,00
+   Taxa de conversão (real x meta): 1,25% x 1,00%
+   CPL (real x meta): R$ 120,00 x R$ 130,00
+   Volume de leads (real x meta): 5 x 5
+
+5) EM UMA FRASE
+   Conversão: Meta atingida | Custo: Meta atingida | Volume: Meta atingida
+==================================================
+
+=====================================================================
+PARTE 5 - SE O FORMULÁRIO PEDIR JUSTIFICATIVA (respostas curtas)
+=====================================================================
+
+1. Por que esse público/campanha?
+   "Jovens de Juiz de Fora e região que querem entrar em tecnologia sem
+   faculdade. A campanha oferece um curso técnico de 18 meses, noturno,
+   com projetos reais - o formato que esse público consegue pagar e
+   conciliar com trabalho."
+
+2. Por que esses canais/formato?
+   "Anúncio pago levando para uma landing page única, com formulário
+   curto (nome, e-mail e cidade). Menos campos = menos abandono; a
+   cidade ajuda a planejar turmas por região."
+
+3. Por que essas metas?
+   "Meta de 1% de conversão é conservadora para tráfego frio; 5 leads
+   com R$ 600 de investimento dá CPL de R$ 120, abaixo do teto de
+   R$ 130 que a escola aceita pagar por interessado."
+
+4. O que a automação resolve?
+   "Assim que o lead se cadastra, ele recebe o e-mail de boas-vindas e
+   entra no CRM. Ninguém precisa copiar dado à mão, e nenhum interessado
+   fica sem resposta."
+
+5. Qual o próximo passo com base nos indicadores?
+   "Com tudo dentro da meta, testar um criativo novo mantendo o mesmo
+   investimento: se a conversão subir, o CPL cai sem gastar mais."
+
+=====================================================================
+PARTE 6 - CHECKLIST FINAL (antes de entregar)
+=====================================================================
+[ ] Aba 1: os 9 campos preenchidos e "Salvar landing page" clicado.
+[ ] Aba 1: os 3 selos de SEO verdes (Título 55, Descrição 148, H1 ok).
+[ ] Aba 2: exatamente 5 leads e todos com "no CRM".
+[ ] Aba 3: números e metas do Cenário A e "Salvar números e metas".
+[ ] Aba 3: "Gerar extrato" -> "Copiar" -> colar na entrega.
+[ ] Recarregar a página (F5) e conferir se tudo continua salvo
+    (é o localStorage funcionando).
+[ ] Se o professor pedir print: tire da aba 3 com as 3 narrativas
+    abertas e do extrato gerado.
+
+ERROS COMUNS QUE DERRUBAM A ATIVIDADE:
+- Clicar 2x em "Popular leads de exemplo" (fica com 10 leads e a
+  conversão dobra).
+- Apagar leads depois de salvar as metas (as contas mudam na hora).
+- Deixar a meta descrição fora de 140-160 caracteres (selo amarelo).
+- Esquecer de clicar em "Salvar" - aí o F5 volta para o demo.
+
+=====================================================================
+FIM
+=====================================================================
